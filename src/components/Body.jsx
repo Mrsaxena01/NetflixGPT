@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Header from './Header';
 import { BG_IMAGE_URL, photoURL } from '../utils/constant';
-import validate from '../utils/Validate';
+import validate from '../utils/validate';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { auth } from '../utils/firebase';
